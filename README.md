@@ -2,7 +2,7 @@
   <img src="screenshots/mascot.png" alt="PlayMentor mascot" width="180">
 </p>
 
-<h1 align="center">PlayMentor 🧬</h1>
+<h1 align="center">PlayMentor </h1>
 
 <p align="center"><b>An adaptive, gamified mobile learning app for Sri Lankan O/L Biology students.</b><br><i>Learn · Play · Grow</i></p>
 
@@ -24,7 +24,7 @@ Built with **Unity 6** and **Firebase** as the PUSL2021 Computing Group Project 
 
 ---
 
-## 📱 Screenshots
+##  Screenshots
 
 <table>
   <tr>
@@ -46,43 +46,43 @@ Built with **Unity 6** and **Firebase** as the PUSL2021 Computing Group Project 
 
 ---
 
-## ✨ Features
+##  Features
 
-### 🎯 Quiz engine
+###  Quiz engine
 - 10 multiple-choice questions per session, filtered by topic and the player's current difficulty
 - **3 lives** per session: a wrong or skipped answer costs a life
 - **Hints** (up to 2 per session) that remove one wrong option
 - **Skip** button, slide-up feedback panel showing the correct answer, XP earned and streak
 - Game-over screen with correct, wrong and XP totals
 
-### 🧠 Adaptive learning
+###  Adaptive learning
 - Every question is tagged **easy**, **medium** or **hard**
 - New topics start at **medium**
 - **3 correct in a row → difficulty goes up · 2 wrong in a row → difficulty goes down**
 - Difficulty state is saved per topic to Firestore and restored next session
 - If a difficulty pool has fewer than 10 questions, it's topped up from neighbouring levels and shuffled (Fisher-Yates)
 
-### 🏆 Gamification
+###  Gamification
 - **XP and levels**: 10 XP per correct answer, +5 bonus on a 3+ streak; `Level = floor(TotalXP / 1000) + 1`
 - **Daily streak** counter
 - **Achievement badges**: First Win, Quick Learn, Bookworm, 100% Score, Week Star and a hidden Mystery Badge
 - **Leaderboard** with weekly, monthly and all-time views plus a podium
 - **Daily challenges** that rotate and reset at midnight UTC
 
-### 📊 Student dashboard
+###  Student dashboard
 Username, level, XP, streak, badge count, recent topic progress bars, today's challenge and a daily motivational quote.
 
-### 🔐 Accounts
+###  Accounts
 - Email/password sign-up and login with Firebase Authentication
 - Password reset by email
 - **Guest mode**: play quizzes without an account (nothing is saved)
 
-### 🎵 Polish
+###  Polish
 Background music with crossfades between scenes, sound effects, button animations, particle bursts and fade transitions. Sound and music preferences are saved locally.
 
 ---
 
-## 📚 Content
+##  Content
 
 **150 questions** across **10 O/L Biology topics** (15 per topic, Grades 10–11):
 
@@ -90,7 +90,7 @@ Chemical Basis of Life · Characteristics of Living Organisms · Cell Structure 
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 PlayMentor uses a **two-tier client–cloud architecture**. The Unity Android app talks directly to Firebase; there's no custom server.
 
@@ -150,7 +150,7 @@ questions/{id}                   topic, topicName, grade, questionText,
 
 ---
 
-## 📂 Project structure
+##  Project structure
 
 ```
 Assets/
@@ -182,7 +182,7 @@ screenshots/                         README images
 
 ---
 
-## 🚀 Getting started
+##  Getting started
 
 ### Requirements
 - **Unity 6** (project version `6000.3.6f1`) with **Android Build Support** (SDK, NDK, OpenJDK)
@@ -205,7 +205,7 @@ screenshots/                         README images
 
 ---
 
-## 🧪 Testing
+##  Testing
 
 - **13 unit tests**, **5 integration tests**, **9 system tests**
 - **User acceptance testing** with five Grade 10–11 students: all five completed the login → topic → quiz flow on their first try without help
@@ -213,7 +213,7 @@ screenshots/                         README images
 
 ---
 
-## 🛣️ Roadmap
+##  Roadmap
 
 - [ ] Teacher and parent dashboards
 - [ ] In-app question authoring for teachers
@@ -226,7 +226,7 @@ screenshots/                         README images
 
 ---
 
-## 🛠️ Tech stack
+##  Tech stack
 
 | Area | Technology |
 |---|---|
@@ -241,7 +241,7 @@ screenshots/                         README images
 
 ---
 
-## 👥 Team (Group 75)
+##  Team (Group 75)
 
 | Member | Main contributions |
 |---|---|
